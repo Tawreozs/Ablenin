@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "Redmi Note 9 Pro",
+      "reason": "дисплей",
+      "date": "02.12.2026, 11:09:34",
+      "contact": "",
+      "contact2": "",
+      "name": "сеседний",
+      "comment": "2500+1000+300",
+      "price": 3800,
+      "partsCost": 1900,
+      "id": "item-1796199032003-26",
+      "status": "active",
+      "updatedAt": 1796199032003
+    },
+    {
       "model": "POCO F8 Pro",
       "reason": "",
       "date": "01.12.2026, 16:42:46",
@@ -1137,5 +1151,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796199024323
+  "updatedAt": 1796199032984
 }
