@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "model": "Redmi Note 10S",
+      "reason": "не включатся",
+      "date": "03.12.2026, 14:59:46",
+      "contact": "89385052263",
+      "contact2": "",
+      "name": "Галина",
+      "comment": "на дискотеку",
+      "id": "item-1796299263235-465",
+      "status": "active",
+      "updatedAt": 1796299263235
+    },
+    {
       "model": "Redmi Note 9 Pro",
       "reason": "дисплей",
       "date": "02.12.2026, 11:09:34",
@@ -1153,5 +1165,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796299235542
+  "updatedAt": 1796299266543
 }
