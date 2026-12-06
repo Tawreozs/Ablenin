@@ -49,8 +49,8 @@
       "comment": "предоплата 1000 остато 1500",
       "id": "item-1796299465845-406",
       "status": "archived",
-      "updatedAt": 1796384174221,
-      "archivedDate": "04.12.2026, 14:36:14"
+      "updatedAt": 1796547184996,
+      "archivedDate": "06.12.2026, 11:53:04"
     },
     {
       "model": "Redmi Note 9 Pro",
@@ -1193,5 +1193,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796396235988
+  "updatedAt": 1796547232097
 }
