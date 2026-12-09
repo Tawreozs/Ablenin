@@ -55,7 +55,7 @@
       "updatedAt": 1796635735508
     },
     {
-      "model": "POCO F8 Pro",
+      "model": "POCO x6 pro 5g",
       "reason": "",
       "date": "01.12.2026, 16:42:46",
       "contact": "89385365481",
@@ -65,7 +65,7 @@
       "price": 650,
       "id": "item-1796132638647-61",
       "status": "active",
-      "updatedAt": 1796819911294
+      "updatedAt": 1796819928359
     },
     {
       "model": "poco c71",
@@ -1264,5 +1264,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796819913886
+  "updatedAt": 1796819929520
 }
