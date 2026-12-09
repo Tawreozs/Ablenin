@@ -81,19 +81,6 @@
       "updatedAt": 1796299263235
     },
     {
-      "model": "POCO F8 Pro",
-      "reason": "",
-      "date": "01.12.2026, 16:42:46",
-      "contact": "89385365481",
-      "contact2": "",
-      "name": "Данила",
-      "comment": "предоплата 500 остаток 150, не заонить а писать",
-      "price": 650,
-      "id": "item-1796132638647-61",
-      "status": "active",
-      "updatedAt": 1796132638647
-    },
-    {
       "model": "poco c71",
       "reason": "",
       "date": "08.12.2026, 14:38:35",
@@ -135,6 +122,20 @@
       "status": "archived",
       "updatedAt": 1796376750195,
       "archivedDate": "04.12.2026, 12:32:30"
+    },
+    {
+      "model": "POCO F8 Pro",
+      "reason": "",
+      "date": "01.12.2026, 16:42:46",
+      "contact": "89385365481",
+      "contact2": "",
+      "name": "Данила",
+      "comment": "предоплата 500 остаток 150, не заонить а писать",
+      "price": 650,
+      "id": "item-1796132638647-61",
+      "status": "archived",
+      "updatedAt": 1796819777349,
+      "archivedDate": "09.12.2026, 15:36:17"
     },
     {
       "model": "redmi 15t",
@@ -1262,5 +1263,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796819767417
+  "updatedAt": 1796819778156
 }
