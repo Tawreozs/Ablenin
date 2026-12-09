@@ -55,20 +55,6 @@
       "updatedAt": 1796635735508
     },
     {
-      "model": "Tecno Spark 9 Pro",
-      "reason": "замена стекла камеры",
-      "date": "04.12.2026, 14:34:41",
-      "contact": "89654711750",
-      "contact2": "",
-      "name": "Владимир",
-      "comment": "предопалата 500 остаток 500",
-      "price": 1000,
-      "partsCost": 60,
-      "id": "item-1796384148776-293",
-      "status": "active",
-      "updatedAt": 1796384148776
-    },
-    {
       "model": "poco c71",
       "reason": "",
       "date": "08.12.2026, 14:38:35",
@@ -82,6 +68,21 @@
       "status": "archived",
       "updatedAt": 1796819766635,
       "archivedDate": "09.12.2026, 15:36:06"
+    },
+    {
+      "model": "Tecno Spark 9 Pro",
+      "reason": "замена стекла камеры",
+      "date": "04.12.2026, 14:34:41",
+      "contact": "89654711750",
+      "contact2": "",
+      "name": "Владимир",
+      "comment": "предопалата 500 остаток 500",
+      "price": 1000,
+      "partsCost": 60,
+      "id": "item-1796384148776-293",
+      "status": "archived",
+      "updatedAt": 1796819789243,
+      "archivedDate": "09.12.2026, 15:36:29"
     },
     {
       "model": "a51 самсунг",
@@ -1264,5 +1265,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796819785813
+  "updatedAt": 1796819789915
 }
