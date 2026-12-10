@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "realme 11 4g",
-      "reason": "азена дисплея",
-      "date": "09.12.2026, 11:57:19",
-      "contact": "89282019262",
-      "contact2": "",
-      "name": "Сергей",
-      "comment": "копия лсд",
-      "price": 3300,
-      "partsCost": 850,
-      "id": "item-1796806717954-609",
-      "status": "active",
-      "updatedAt": 1796806717954
-    },
-    {
       "model": "самсунг а31",
       "reason": "замена дислея замена динамика громкого",
       "date": "08.12.2026, 15:23:02",
@@ -67,6 +53,21 @@
       "status": "archived",
       "updatedAt": 1796899111522,
       "archivedDate": "10.12.2026, 13:38:31"
+    },
+    {
+      "model": "realme 11 4g",
+      "reason": "азена дисплея",
+      "date": "09.12.2026, 11:57:19",
+      "contact": "89282019262",
+      "contact2": "",
+      "name": "Сергей",
+      "comment": "копия лсд",
+      "price": 3300,
+      "partsCost": 850,
+      "id": "item-1796806717954-609",
+      "status": "archived",
+      "updatedAt": 1796899113785,
+      "archivedDate": "10.12.2026, 13:38:33"
     },
     {
       "model": "poco c71",
@@ -1265,5 +1266,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796899112499
+  "updatedAt": 1796899114665
 }
