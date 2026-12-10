@@ -1,19 +1,6 @@
 {
   "items": [
     {
-      "model": "реалми 12 плюс",
-      "reason": "гугл акк",
-      "date": "09.12.2026, 14:55:32",
-      "contact": "89889432956",
-      "contact2": "",
-      "name": "Кирилл",
-      "comment": "",
-      "price": 2000,
-      "id": "item-1796817410384-8",
-      "status": "active",
-      "updatedAt": 1796817410384
-    },
-    {
       "model": "realme 11 4g",
       "reason": "азена дисплея",
       "date": "09.12.2026, 11:57:19",
@@ -66,6 +53,20 @@
       "id": "item-1796132638647-61",
       "status": "active",
       "updatedAt": 1796819928359
+    },
+    {
+      "model": "реалми 12 плюс",
+      "reason": "гугл акк",
+      "date": "09.12.2026, 14:55:32",
+      "contact": "89889432956",
+      "contact2": "",
+      "name": "Кирилл",
+      "comment": "",
+      "price": 2000,
+      "id": "item-1796817410384-8",
+      "status": "archived",
+      "updatedAt": 1796899111522,
+      "archivedDate": "10.12.2026, 13:38:31"
     },
     {
       "model": "poco c71",
@@ -1264,5 +1265,5 @@
     "item-1779959007158-200"
   ],
   "partsUpdatedAt": 1779959159091,
-  "updatedAt": 1796899086407
+  "updatedAt": 1796899112499
 }
